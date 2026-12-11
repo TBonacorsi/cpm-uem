@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -14,12 +15,10 @@
 
             <h1>Congressos de Performance Musical</h1>
             <h2>Universidade Estadual de Maringá</h2>
-            <p class="edition-current">III Edição - 2026</p>
-            <p> </p>
+<!-- <p class="edition-current">III Edição - 2026</p> ++ Numero da edição vem sempre aqui--> 
+            <span class="edition-status">Edição encerrada</span>
             <img src="Aesthetic_Twitter_Header-removebg-preview.png" alt="Logos dos Patrocinadores e Realização" class="banner-logos-strip">
 
-        </div>
-    </header>
         </div>
     </header>
 
@@ -27,39 +26,110 @@
     <nav class="navbar">
         <div class="nav-container">
             <ul>
+                <li><a href="#agradecimento">Obrigado</a></li>
                 <li><a href="#home">Sobre</a></li>
-                <li><a href="#inscricoes">Inscrições</a></li>
-                <li><a href="#programacao">Edição atual</a></li>
                 <li><a href="#anais">Anais</a></li>
+                <li><a href="#programacao">III Edição</a></li>
+                <li><a href="#inscricoes">Editais</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
         </div>
     </nav>
 
     <main>
+        <!-- SEÇÃO: AGRADECIMENTO -->
+        <section id="agradecimento" class="container">
+            <div class="section-box thanks-box">
+                <h3>Obrigado por fazer parte da III edição</h3>
+
+                <p>A III edição do Congresso de Performance Musical chegou ao fim, e só foi possível graças a quem esteve conosco: autores, intérpretes, debatedores, ouvintes, comitês, equipe organizadora e todas as pessoas e instituições que apoiaram o evento.</p>
+                <p>Cada trabalho apresentado e cada conversa nos corredores ajudaram a ampliar o espaço de discussão sobre a performance musical no Brasil. A nossa gratidão a todos e a todas.</p>
+                <p>O site entra agora em pausa, até as próximas novidades. Os anais da III edição já estão disponíveis para download!</p>
+
+                <p class="thanks-sign">Comissão Organizadora do CPM</p>
+
+                <div class="thanks-actions">
+                    <a href="#anais" class="primary">Baixar os anais</a>
+                    <a href="https://www.instagram.com/cpmuem" target="_blank" rel="noopener">Siga @cpmuem</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: ANAIS / ARQUIVOS -->
+        <section id="anais" class="container">
+            <div class="section-box">
+                <h3 class="section-title">Anais do Congresso</h3>
+                <p>Baixe abaixo os anais completos de cada edição. O botão "Como citar" mostra a referência pronta em ABNT.</p>
+
+                <!-- BLOCO 2026 -->
+                <div class="year-block">
+                    <div class="year-header">
+                        <h4>III CPM - 2026</h4>
+                        <span class="year-tag">2026</span>
+                    </div>
+                    <ul class="file-list">
+                        <li class="anais-item">
+                            <!-- ATENÇÃO: confirme o nome do arquivo que você subir -->
+                            <a href="ANAIS-CPM-2026-Final.pdf" download target="_blank">
+                                <span>Anais completos - 2026</span>
+                                <span class="file-type">PDF</span>
+                            </a>
+                            <button type="button" class="btn-cite"
+                                    data-edicao="3" data-ano="2026" data-arquivo="ANAIS-CPM-2026-Final.pdf">
+                                Como citar (ABNT)
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- BLOCO 2025 -->
+                <div class="year-block">
+                    <div class="year-header">
+                        <h4>II CPM - 2025</h4>
+                        <span class="year-tag">2025</span>
+                    </div>
+                    <ul class="file-list">
+                        <li class="anais-item">
+                            <a href="ANAIS-CPM-2025-Final.pdf" download target="_blank">
+                                <span>Anais completos - 2025</span>
+                                <span class="file-type">PDF</span>
+                            </a>
+                            <button type="button" class="btn-cite"
+                                    data-edicao="2" data-ano="2025" data-arquivo="ANAIS-CPM-2025-Final.pdf">
+                                Como citar (ABNT)
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- BLOCO 2024 -->
+                <div class="year-block">
+                    <div class="year-header">
+                        <h4>I CPM - 2024</h4>
+                        <span class="year-tag">2024</span>
+                    </div>
+                    <ul class="file-list">
+                        <li class="anais-item">
+                            <a href="ANAIS-CPM-2024-Final.pdf" download target="_blank">
+                                <span>Anais completos - 2024</span>
+                                <span class="file-type">PDF</span>
+                            </a>
+                            <button type="button" class="btn-cite"
+                                    data-edicao="1" data-ano="2024" data-arquivo="ANAIS-CPM-2024-Final.pdf">
+                                Como citar (ABNT)
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
         <!-- SEÇÃO: HOME / APRESENTAÇÃO -->
         <section id="home" class="container">
             <div class="section-box">
                 <h3>Apresentação</h3>
-                
-                <!-- COPIE O TEXTO DE APRESENTAÇÃO AQUI -->
-                <p>O Congresso de Performance Musical da UEM se apresenta como uma iniciativa do grupo de pesquisa "Os problemas da Interpretação", sob liderança do professor Dr. Flávio Apro, buscando fomentar, desenvolver e ampliar os espaços públicos de discussão sobre a performance musical no âmbito da pesquisa nacional.</p>
-            </div>
-            <div class="section-box">
-                <h3>Da sala de concerto à trincheira: o papel da performance musical no atual contexto sócio-político</h3>
-                
-                <!-- COPIE O TEXTO DE APRESENTAÇÃO AQUI -->
-                <p>Vivemos em 2026 sob o avanço de uma estética política que se alimenta do simplório, do
-repetitivo e do anti-intelectual: o algoritmo achata o tempo de atenção, o slogan substitui
-a frase, o meme anula a contradição. Esta estética é, no fundo, uma arma do
-reacionarismo que subestima a inteligência da classe trabalhadora e dissolve a
-capacidade de pensar criticamente a realidade.
-Diante dessa perspectiva, o III Congresso de Performance Musical não pretende ser um
-evento neutro. Partimos da premissa de que tocar um instrumento, nesta atual sociedade
-capitalista, é um ato político. A verdadeira virtuosidade talvez hoje não resida mais
-apenas na velocidade ou na precisão, mas também na capacidade de tornar a experiência
-de escuta musical mais profunda e, ao mesmo tempo, acessível sem rebaixá-la, usando as
-armas do inimigo para desmontar o seu próprio campo estético.</p>
+
+                <p>O Congresso de Performance Musical da UEM se apresenta como uma iniciativa do grupo de pesquisa Os problemas da Interpretação, sob liderança do professor Dr. Flávio Apro, buscando fomentar, desenvolver e ampliar os espaços públicos de discussão sobre a performance musical no âmbito da pesquisa nacional.</p>
             </div>
         </section>
 
@@ -67,8 +137,7 @@ armas do inimigo para desmontar o seu próprio campo estético.</p>
         <section id="expediente" class="container">
             <div class="section-box">
                 <h3 class="section-title">Expediente</h3>
-                
-                <!-- COPIE OS NOMES E CARGOS AQUI (pode usar listas <ul> ou parágrafos <p>) -->
+
                 <div class="team-grid">
                     <div class="team-member">
                         <strong>Comissão Organizadora</strong>
@@ -101,7 +170,7 @@ armas do inimigo para desmontar o seu próprio campo estético.</p>
                         <p>Prof. Dr. Flávio Apro - UEM</p>
                         <p>Prof.  Dr. Gabriel Návia - UNILA</p>
                         <p>Prof. Dr. Luciano Cesar Morais e Silva - UNESP</p>
-                        <p>Prof. Ms. Rodrigo J. Marques - UEM</p>
+                        <p>Prof. Ms. Rodrigo M. Jardini - UEM</p>
                         <p>Profa. Dra. Rosana Lamosa - UNESP</p>
                         <p>Profa. Dra. Sônia Albano de Lima - UNESP</p>
                         <p>Profa. Ms. Thayná Bonacorsi Xavier - USP</p>
@@ -125,186 +194,59 @@ CEP 87020-900 - Maringá - PR - BR</p>
             </div>
         </section>
 
-<!-- SEÇÃO: INSCRIÇÕES -->
-        <section id="inscricoes" class="container">
-            <div class="section-box">
-                <h2>Inscrições</h2>
-                
-                <!-- COPIE O TEXTO DE INSCRIÇÕES AQUI -->
-                <h3>Editais</h3>
-                <p>Edital para submissão Resumos Expandidos 2026</p>
-                <ul class="file-list">
-                        <li>
-                            <a href="EDITAL_CPM_2026_Submissao_de_trabalhos.pdf" download target="_blank">
-                                <span class="file-type">PDF</span>
-                            </a>
-                        </li>
-                    </ul>
-                <p>Edital para submissão Recital dos Alunos 2026</p>
-                <ul class="file-list">
-                        <li>
-                            <a href="EDITAL_CPM_2026_Submissao_Videos.pdf" download target="_blank">
-                                <span class="file-type">PDF</span>
-                            </a>
-                        </li>
-                    </ul>
-                <h3>Template</h3>
-                <ul class="file-list">
-                    <li>
-                        <a href="Template Resumos 2026.docx" download target="_blank">
-                            <span class="file-type">DOCX</span>
-                        </a>
-                    </li>
-                </ul>
-
-                <h3>Lista - Trabalhos Selecionados</h3>
-                <p>Os trabalhos selecionados podem ser vistos no pdf abaixo:</p>
-                 <ul class="file-list">
-                    <li>
-                        <a href="Aprovados_CPM_2026.pdf" download target="_blank">
-                            <span class="file-type">PDF</span>
-                        </a>
-                    </li>
-                </ul>
-
-                <p></p>
-
-                <h3>Orientações para apresentação</h3>
-                <p>As orientações estão disponíveis no pdf abaixo. Qualquer questão extra deve ser encaminhada via email.</p>
-                 <ul class="file-list">
-                    <li>
-                        <a href="FAQ_III_CPM.pdf" download target="_blank">
-                            <span class="file-type">PDF</span>
-                        </a>
-                    </li>
-                </ul>
-
-                 <h3>Manual do Participante</h3>
-                <p>O arquivo do manual pode ser acessado pelo seguinte link</p>
-                 <ul class="file-list">
-                    <li>
-                        <a href="https://drive.google.com/file/d/1mMCs8LJBniprp39XWgfgwj7XhHLVIcJ-/view?usp=sharing" target="_blank">
-                            <span class="file-type">PDF</span>
-                        </a>
-                    </li>
-                </ul>
-
-                <p></p>
-
-
-                <h3>Inscrições</h3>
-                <p>As inscrições como ouvintes para a III Edição já estão abertas</p>
-        
-        <!-- BOTÃO PARA O FORMS 
-                <a href="https://forms.gle/3d4A283RCp4QED739" target="_blank" class="btn-forms">
-                        Enviar Vídeos / Fazer Inscrição
-                        </a> -->
-                <a href="https://forms.gle/3jHHDcJcUt9L46er7" target="_blank" class="btn-forms">
-                        Fazer Inscrição
-                        </a>
-
-                
-            </div>
-        </section>   
-
-        <!-- SEÇÃO: PROGRAMAÇÃO -->
+        <!-- SEÇÃO: PROGRAMAÇÃO (agora como registro da III edição) -->
         <section id="programacao" class="container">
             <div class="section-box">
-                <h3 class="section-title">Programação</h3>
-                <!-- COPIE A TABELA DA PROGRAMAÇÃO AQUI -->
-                <!-- Dica: Se não souber usar tabela, pode usar listas também! -->
+                <h3 class="section-title">Programação da III Edição</h3>
+                <p>Realizada nos dias 29 e 30 de outubro de 2026.</p>
+
                 <div class="schedule-day">
-                    <h4>Dia 29 de Outubro (quinta-feira) - Auditório Fábio Miguel (sala 116)</h4>
+                    <h4>Dia 29 de Outubro (quinta-feira)</h4>
                     <ul class="schedule-list">
                         <li><span class="time">12:00</span> - Credenciamento</li>
                         <li><span class="time">13:00</span> - Abertura Oficial</li>
-                        <li><span class="time">14:00 - 16:00</span> - Mesa Temática 1: Sociedade, Performance e novas tecnologias*</li>
-                        <li><span class="time">16:00 </span> - Coffee break</li>
-                        <li><span class="time">17:00 - 18h45</span> - Abertura: Recitais dos Participantes aprovados via submissão</li>
+                        <li><span class="time">14:00 - 16:00</span> - Mesa Temática 1: Sociedade, Performance e novas tecnologias</li>
+                        <li><span class="time">17:00 - 18h45</span> - Recitais</li>
+                        <li><span class="time">20:00</span> - Performance de abertura do Congresso </li>
                     </ul>
                 </div>
 
                 <div class="schedule-day">
                     <h4>Dia 30 de Outubro (sexta-feira)</h4>
                     <ul class="schedule-list">
-                        <li><span class="time">10:00 - 12:30</span> - Apresentação de trabalhos I: sessões de comunicação oral</li>
-                        <li><span class="time">12:30 - 14:00</span> - Almoço </li>
-                        <li><span class="time">14:00 - 15:30</span> - Apresentação de trabalhos II: sessões de comunicação oral </li>
-                        <li><span class="time">15:30 </span> - Coffee break</li>
-                        <li><span class="time">16:00 - 18:00</span> - Mesa Temática 2: Mercado de Trabalho e precarização*</li>
-                        <li><span class="time">19:00</span> - Recital de encerramento - Sala 108</li>
+                        <li><span class="time">10:00 - 12:30</span> - Apresentação de trabalhos I</li>
+                        <li><span class="time">14:00 - 15:30</span> - Apresentação de trabalhos II</li>
+                        <li><span class="time">16:00 - 18:00</span> - Mesa Temática 2: Mercado de Trabalho e precarização</li>
+                        <li><span class="time">19:00</span> - Recital de encerramento</li>
                     </ul>
                 </div>
-
-                <h4> *Debatedores da mesa 1: Helen Gallo, Luciano Morais e William Teixeira. Mediadora: Sonia Albano de Lima.</h4>
-                <h4> *Debatedores da mesa 2: Juliana Starling, Abel Rocha e Maurício De Bonis. Mediadora: Danieli Longo</h4>
-                <h4> Programação sujeita a modificações</h4>
             </div>
-
-             <h3>Programação detalhada</h3>
-                <p>Clique nas imagens para ampliar:</p>
-
-        <div class="image-gallery">
-    <img src="1.png"
-        onclick="openLightbox(this)">
-    <img src="2.png"
-        onclick="openLightbox(this)">
-    <img src="3.png"
-        onclick="openLightbox(this)">
-    <img src="4.png"
-        onclick="openLightbox(this)">
-    <img src="5.png"
-        onclick="openLightbox(this)">
-    <img src="6.png"
-        onclick="openLightbox(this)">
-    <img src="7.png"
-        onclick="openLightbox(this)">
-</div>
-
-<!-- Lightbox -->
-        <div class="lightbox" id="lightbox" onclick="closeLightbox()">
-            <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
-            <img id="lightbox-img" src="" alt="">
-        </div>
         </section>
 
-        <!-- SEÇÃO: ANAIS / ARQUIVOS -->
-        <section id="anais" class="container">
+        <!-- SEÇÃO: EDITAIS (arquivo) -->
+        <section id="inscricoes" class="container">
             <div class="section-box">
-                <h3 class="section-title">Anais do Congresso</h3>
-                <p>Baixe abaixo os anais completos das edições anteriores:</p>
+                <h3 class="section-title">Editais da III Edição</h3>
 
-                <!-- BLOCO 2024 -->
-                <div class="year-block">
-                    <div class="year-header">
-                        <h4>I CPM - 2024</h4>
-                        <span class="year-tag">2024</span>
-                    </div>
-                    <ul class="file-list">
-                        <li>
-                            <a href="ANAIS-CPM-2024-Final.pdf" download target="_blank">
-                                <span>Anais completos - 2024</span>
-                                <span class="file-type">PDF</span>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
+                <p class="closed-note">As inscrições e submissões da III edição estão encerradas. Novas informações serão divulgadas aqui e no Instagram @cpmuem.</p>
 
-                <!-- BLOCO 2023 -->
-                <div class="year-block">
-                    <div class="year-header">
-                        <h4>II CPM - 2025</h4>
-                        <span class="year-tag">2025</span>
-                    </div>
-                    <ul class="file-list">
-                        <li>
-                            <a href="Anais2025-Final.pdf" download target="_blank">
-                                <span>Anais completos - 2025</span>
-                                <span class="file-type">PDF</span>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
+                <h4>Edital para submissão Resumos Expandidos 2026</h4>
+                <ul class="file-list">
+                    <li>
+                        <a href="EDITAL_CPM_2026_Submissao_de_trabalhos.pdf" download target="_blank">
+                            <span class="file-type">PDF</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <h4>Edital para submissão Recital dos Alunos 2026</h4>
+                <ul class="file-list">
+                    <li>
+                        <a href="EDITAL_CPM_2026_Submissao_Videos.pdf" download target="_blank">
+                            <span class="file-type">PDF</span>
+                        </a>
+                    </li>
+                </ul>
             </div>
         </section>
 
@@ -312,7 +254,7 @@ CEP 87020-900 - Maringá - PR - BR</p>
         <section id="contato" class="container">
             <div class="section-box">
                 <h3 class="section-title">Contato</h3>
-                
+
                 <p><strong>Email:</strong> cpmuem@gmail.com</p>
                 <p><strong>Local:</strong> Av. Colombo, 5790 - Jd. Universitário CEP 87020-900 - Maringá - PR</p>
                 <p><strong>Instagram:</strong> @cpmuem</p>
@@ -321,32 +263,100 @@ CEP 87020-900 - Maringá - PR - BR</p>
         </section>
     </main>
 
+    <!-- POP-UP: COMO CITAR -->
+    <dialog class="cite-dialog" id="cite-dialog" aria-labelledby="cite-title">
+        <div class="cite-dialog-inner">
+            <h4 id="cite-title">Como citar (ABNT)</h4>
+            <p class="cite-sub" id="cite-sub"></p>
+            <div class="cite-text" id="cite-text"></div>
+            <p class="cite-feedback" id="cite-feedback" role="status" aria-live="polite"></p>
+            <div class="cite-actions">
+                <button type="button" id="cite-copy" class="primary">Copiar referência</button>
+                <button type="button" id="cite-close">Fechar</button>
+            </div>
+        </div>
+    </dialog>
+
     <!-- RODAPÉ -->
     <footer>
         <div class="footer-content">
             <p>&copy; 2026 CPM UEM - Congressos de Performance Musical</p>
-            <p>Desenvolvido pelo grupo de pesquisa "Os Problemas da interpretação"</p>
+            <p>Desenvolvido pelo grupo de pesquisa Os Problemas da interpretação</p>
         </div>
     </footer>
 
     <script>
-function openLightbox(img) {
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightbox-img');
-    lightboxImg.src = img.src;
-    lightboxImg.alt = img.alt;
-    lightbox.classList.add('active');
-}
+        (function () {
+            var SITE = 'https://cpmuem.com.br/';
+            var MESES = ['jan.', 'fev.', 'mar.', 'abr.', 'maio', 'jun.',
+                         'jul.', 'ago.', 'set.', 'out.', 'nov.', 'dez.'];
 
-function closeLightbox() {
-    document.getElementById('lightbox').classList.remove('active');
-}
+            var dialog   = document.getElementById('cite-dialog');
+            var sub      = document.getElementById('cite-sub');
+            var textBox  = document.getElementById('cite-text');
+            var feedback = document.getElementById('cite-feedback');
+            var plainRef = '';
+            var htmlRef  = '';
 
-// Fecha com a tecla ESC (opcional, mas recomendado)
-document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') closeLightbox();
-});
-</script>
-    
+            // Data de hoje no formato ABNT: 11 dez. 2026
+            function dataAcesso() {
+                var d = new Date();
+                return d.getDate() + ' ' + MESES[d.getMonth()] + ' ' + d.getFullYear();
+            }
+
+            function montarReferencia(edicao, ano, arquivo) {
+                var url = SITE + arquivo;
+                var inicio = 'CONGRESSO DE PERFORMANCE MUSICAL, ' + edicao + '., ' + ano + ', Maringá. ';
+                var fim = ' [...]. Maringá: Universidade Estadual de Maringá, ' + ano + '. ' +
+                          'Disponível em: ' + url + '. Acesso em: ' + dataAcesso() + '.';
+                plainRef = inicio + 'Anais' + fim;
+                htmlRef  = inicio + '<strong>Anais</strong>' + fim;
+            }
+
+            document.querySelectorAll('.btn-cite').forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    var edicao  = btn.dataset.edicao;
+                    var ano     = btn.dataset.ano;
+                    var arquivo = btn.dataset.arquivo;
+
+                    montarReferencia(edicao, ano, arquivo);
+                    sub.textContent = 'Anais completos do ' + ['', 'I', 'II', 'III'][edicao] + ' CPM (' + ano + ')';
+                    textBox.innerHTML = htmlRef;
+                    feedback.textContent = '';
+                    dialog.showModal();
+                });
+            });
+
+            document.getElementById('cite-copy').addEventListener('click', function () {
+                function ok()   { feedback.textContent = 'Referência copiada!'; }
+                function fail() { feedback.textContent = 'Não foi possível copiar. Selecione o texto e copie manualmente.'; }
+
+                // Tenta copiar com negrito (para colar em Word/Docs); senão, texto simples
+                if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+                    var item = new ClipboardItem({
+                        'text/html':  new Blob([htmlRef],  { type: 'text/html' }),
+                        'text/plain': new Blob([plainRef], { type: 'text/plain' })
+                    });
+                    navigator.clipboard.write([item]).then(ok, function () {
+                        navigator.clipboard.writeText(plainRef).then(ok, fail);
+                    });
+                } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(plainRef).then(ok, fail);
+                } else {
+                    fail();
+                }
+            });
+
+            document.getElementById('cite-close').addEventListener('click', function () {
+                dialog.close();
+            });
+
+            // Fecha ao clicar fora da caixa
+            dialog.addEventListener('click', function (e) {
+                if (e.target === dialog) dialog.close();
+            });
+        })();
+    </script>
+
 </body>
 </html>

@@ -1,8 +1,15 @@
+
 /* Reset e Configurações Gerais */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+:root {
+    --cpm-accent: #2a5298;        /* cor dos botões novos (mesmo azul do btn-forms) */
+    --cpm-accent-text: #ffffff;
+    --cpm-soft: #f3f1ee;          /* fundo suave da caixa da referência e do aviso */
 }
 
 body {
@@ -87,6 +94,16 @@ body {
     font-weight: bold;
 }
 
+/* Selo "Edição encerrada" */
+.edition-status {
+    display: inline-block;
+    margin: 0 0 20px 8px;
+    padding: 6px 16px;
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
 /* ===== MENU ===== */
 .navbar {
     background-color: #82868b;
@@ -157,65 +174,69 @@ body {
     font-size: 1.8rem;
 }
 
-/* Galeria de imagens */
-.image-gallery {
+/* ===== AGRADECIMENTO ===== */
+.thanks-box {
+    text-align: center;
+    padding: 40px 24px;
+}
+
+.thanks-box h3 {
+    color: #004aad;
+    font-size: 1.9rem;
+    margin-bottom: 16px;
+}
+
+.thanks-box p {
+    max-width: 62ch;
+    margin: 0 auto 14px;
+    line-height: 1.7;
+}
+
+.thanks-box .thanks-sign {
+    margin-top: 22px;
+    font-style: italic;
+}
+
+.thanks-actions {
+    margin-top: 26px;
     display: flex;
     gap: 12px;
-    flex-wrap: wrap;
-    margin-top: 16px;
-}
-
-.image-gallery img {
-    width: 200px;
-    height: 140px;
-    object-fit: cover;
-    border-radius: 8px;
-    cursor: pointer;
-    border: 2px solid #ddd;
-    transition: transform 0.2s, border-color 0.2s;
-}
-
-.image-gallery img:hover {
-    transform: scale(1.05);
-    border-color: #888;
-}
-
-/* Lightbox (popup) */
-.lightbox {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: rgba(0,0,0,0.85);
-    z-index: 9999;
     justify-content: center;
-    align-items: center;
+    flex-wrap: wrap;
 }
 
-.lightbox.active {
-    display: flex;
+.thanks-actions a {
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    border: 1px solid var(--cpm-accent);
+    color: var(--cpm-accent);
+    transition: background 0.2s, color 0.2s;
 }
 
-.lightbox img {
-    max-width: 90vw;
-    max-height: 90vh;
-    border-radius: 8px;
-    box-shadow: 0 0 40px rgba(0,0,0,0.6);
+.thanks-actions a:hover {
+    background: var(--cpm-accent);
+    color: var(--cpm-accent-text);
 }
 
-.lightbox-close {
-    position: fixed;
-    top: 20px;
-    right: 28px;
-    font-size: 2.5rem;
-    color: white;
-    cursor: pointer;
-    line-height: 1;
-    user-select: none;
+.thanks-actions a.primary {
+    background: var(--cpm-accent);
+    color: var(--cpm-accent-text);
 }
 
-.lightbox-close:hover {
-    color: #ccc;
+.thanks-actions a.primary:hover {
+    background: #1e3c72;
 }
+
+/* Aviso de inscrições encerradas */
+.closed-note {
+    background: var(--cpm-soft);
+    border-left: 4px solid var(--cpm-accent);
+    padding: 14px 18px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
 /* ===== EQUIPE / EXPEDIENTE ===== */
 .team-grid {
     display: grid;
@@ -320,6 +341,115 @@ body {
     font-size: 0.7rem;
     padding: 2px 6px;
     border-radius: 3px;
+}
+
+/* Item dos anais: link ocupa o espaço e o botão "Como citar" fica à direita */
+.file-list li.anais-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-right: 20px;
+}
+
+.file-list li.anais-item a {
+    flex: 1;
+}
+
+.btn-cite {
+    font: inherit;
+    font-size: 0.9rem;
+    cursor: pointer;
+    white-space: nowrap;
+    padding: 6px 14px;
+    border-radius: 6px;
+    border: 1px solid var(--cpm-accent);
+    background: transparent;
+    color: var(--cpm-accent);
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn-cite:hover,
+.btn-cite:focus-visible {
+    background: var(--cpm-accent);
+    color: var(--cpm-accent-text);
+}
+
+/* Em telas pequenas o botão desce para a linha de baixo */
+@media (max-width: 520px) {
+    .file-list li.anais-item {
+        flex-wrap: wrap;
+        padding: 0 20px 12px 0;
+    }
+    .btn-cite {
+        margin-left: 20px;
+    }
+}
+
+/* Pop-up (elemento <dialog> nativo: fecha com Esc e prende o foco) */
+dialog.cite-dialog {
+    width: min(560px, 92vw);
+    border: none;
+    border-radius: 10px;
+    padding: 0;
+    margin: auto;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+dialog.cite-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.cite-dialog-inner {
+    padding: 24px;
+}
+
+.cite-dialog h4 {
+    margin: 0 0 4px;
+    color: #004aad;
+}
+
+.cite-dialog .cite-sub {
+    margin: 0 0 14px;
+    font-size: 0.9rem;
+    opacity: 0.75;
+}
+
+.cite-text {
+    background: var(--cpm-soft);
+    padding: 14px 16px;
+    border-radius: 6px;
+    line-height: 1.6;
+    text-align: left;
+    word-break: break-word;
+}
+
+.cite-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 16px;
+}
+
+.cite-actions button {
+    font: inherit;
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: 1px solid var(--cpm-accent);
+    background: transparent;
+    color: var(--cpm-accent);
+}
+
+.cite-actions button.primary {
+    background: var(--cpm-accent);
+    color: var(--cpm-accent-text);
+}
+
+.cite-feedback {
+    min-height: 1.2em;
+    margin: 10px 0 0;
+    font-size: 0.85rem;
+    text-align: right;
 }
 
 /* ===== RODAPÉ ===== */
