@@ -29,7 +29,7 @@
                 <li><a href="#agradecimento">Obrigado</a></li>
                 <li><a href="#home">Sobre</a></li>
                 <li><a href="#anais">Anais</a></li>
-                <li><a href="#programacao">III Edição</a></li>
+            <!--      <li><a href="#programacao">III Edição</a></li> Edição atual vem aqui -->
                 <li><a href="#inscricoes">Editais</a></li>
                 <li><a href="#edicoes-anteriores">Edições anteriores</a></li>
                 <li><a href="#contato">Contato</a></li>
@@ -50,7 +50,7 @@
                 <p class="thanks-sign">Comissão Organizadora do CPM</p>
 
                 <div class="thanks-actions">
-                    <a href="#anais" class="primary">Baixar os anais</a>
+                 <!--      <a href="#anais" class="primary">Baixar os anais</a> -->
                     <a href="https://www.instagram.com/cpmuem" target="_blank" rel="noopener">Siga @cpmuem</a>
                 </div>
             </div>
@@ -60,7 +60,8 @@
         <section id="anais" class="container">
             <div class="section-box">
                 <h3 class="section-title">Anais do Congresso</h3>
-                <p>Baixe abaixo os anais completos de cada edição. O botão "Como citar" mostra a referência pronta em ABNT.</p>
+                <p>Baixe abaixo os anais completos de cada edição. </p> 
+                <p>O botão "Como citar" mostra a referência pronta em ABNT.</p>
 
                 <!-- BLOCO 2026 -->
                 <div class="year-block">
@@ -70,7 +71,6 @@
                     </div>
                     <ul class="file-list">
                         <li class="anais-item">
-                            <!-- ATENÇÃO: confirme o nome do arquivo que você subir -->
                             <a href="ANAIS-CPM-2026-Final.pdf" download target="_blank">
                                 <span>Anais completos - 2026</span>
                                 <span class="file-type">PDF</span>
@@ -212,7 +212,7 @@ CEP 87020-900 - Maringá - PR - BR</p>
             </div>
         </section>
 
-        <!-- SEÇÃO: PROGRAMAÇÃO (agora como registro da III edição) -->
+        <!-- SEÇÃO: PROGRAMAÇÃO (agora como registro da III edição)
         <section id="programacao" class="container">
             <div class="section-box">
                 <h3 class="section-title">Programação da III Edição</h3>
@@ -235,7 +235,7 @@ CEP 87020-900 - Maringá - PR - BR</p>
                         <li><span class="time">10:00 - 12:30</span> - Apresentação de trabalhos I</li>
                         <li><span class="time">14:00 - 15:30</span> - Apresentação de trabalhos II</li>
                         <li><span class="time">16:00 - 18:00</span> - Mesa Temática 2: Mercado de Trabalho e precarização</li>
-                        <li><span class="time">19:00</span> - Recital de encerramento</li>
+                        <li><span class="time">19:00</span> - Recital de encerramento</li>  -->
                     </ul>
                 </div>
             </div>
@@ -274,8 +274,43 @@ CEP 87020-900 - Maringá - PR - BR</p>
         <h3 class="section-title">Edições anteriores</h3>
         <p>Clique em uma edição para ver as informações e o material dela.</p>
 
+        <!-- ================= 2026 ================= -->
+        <details class="edition-item">
+            <summary>
+                <span class="edition-title">III CPM - 2026</span>
+                <span class="year-tag">2026</span>
+            </summary>
+
+            <div class="edition-body">
+                <ul class="edition-meta">
+                    <li>Edição presencial em São Paulo (SP)</li>
+                    <!-- Se tiver as datas, acrescente: <li>00 a 00 de mês de 2024</li> -->
+                    <li>23 trabalhos publicados nos anais</li>
+                </ul>
+
+                <!-- CARTAZ: salve a imagem do post do Instagram, descomente e ajuste o nome -->
+                <!--
+                <figure class="edition-poster">
+                    <img src="cartaz-cpm-2024.jpg" alt="Cartaz da I edição do CPM, 2024">
+                </figure>
+                -->
+
+                <h4>Anais</h4>
+                <ul class="file-list">
+                    <li class="anais-item">
+                        <a href="ANAIS-CPM-2026-Final.pdf" download target="_blank">
+                            <span>Anais completos - 2024</span>
+                            <span class="file-type">PDF</span>
+                        </a>
+                        <button type="button" class="btn-cite"
+                                data-edicao="1" data-ano="2026" data-arquivo="ANAIS-CPM-2026-Final.pdf">
+                            Como citar (ABNT)
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </details>
         <!-- ================= 2025 ================= -->
-        <!-- Para abrir já expandida, escreva: <details class="edition-item" open> -->
         <details class="edition-item">
             <summary>
                 <span class="edition-title">II CPM - 2025</span>
@@ -383,10 +418,6 @@ CEP 87020-900 - Maringá - PR - BR</p>
                 </ul>
             </div>
         </details>
-
-        <!-- Quando a III edição virar "anterior", copie um bloco <details> acima,
-             troque os dados (data-edicao="3", data-ano="2026", arquivo dos anais)
-             e coloque-o por cima do de 2025. -->
     </div>
 </section>
 
